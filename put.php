@@ -1,6 +1,6 @@
 <?php
 
-//Sets the editted question and priority.
+//Sets the edited question and priority.
 if(isset($_GET["submission"])) {
 $question = $_GET['updatedq'];
 $priority = $_GET['priority'];

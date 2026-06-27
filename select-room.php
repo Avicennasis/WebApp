@@ -37,7 +37,7 @@ $(document).ready(function() {
             if(request.startTime != null && request.endTime != null){
                 var st = request.startTime.split(/[- :]/);
                 var et = request.endTime.split(/[- :]/);				
-				//set the date and start and end times as a string to spit onto the box
+				//set the date and start and end times as a string to split onto the box
                 time = st[1]+"/"+st[2]+"/"+st[0]+" "+ st[3]+":"+st[4]+" - "+et[3]+":"+et[4];
             } else {
                 time = "Date and time TBC"
@@ -93,7 +93,7 @@ $(document).ready(function() {
                 +eventPost
                 +"</div> <br> Contact information: <div id='EDemail'>"
 				+eventEmail
-				+"</div> <div is='EDphone'>"
+				+"</div> <div id='EDphone'>"
 				+eventPhone
 				+"</div>"
 				
